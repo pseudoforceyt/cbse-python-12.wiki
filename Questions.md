@@ -354,7 +354,7 @@ Designation, Department and Salary. Read from the file and display the Name and 
 
 ***
 
-24.BCCI has created a dictionary containing top players and their runs as key value pairs of a cricket team. Write an interactive Python program
+24. BCCI has created a dictionary containing top players and their runs as key value pairs of a cricket team. Write an interactive Python program
 using the functions Push(), Pop_and_Display() to do the following operations:
 
 i) Push() - Push the keys (name of the players) from the dictionary of the form SCORE={"KAPIL":40, "SACHIN":55, "SAURAV":80, "RAHUL":35,
